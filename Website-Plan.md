@@ -1,4 +1,4 @@
-**Admin can control/follow**
+![L3D Wallpaper](https://s14.postimg.org/lv7up0b8h/10991087_947070678644764_7132433367608028737_n.jpg)**Admin can control/follow**
 * Dashboard
 * Statistics about 
 * The traffic
