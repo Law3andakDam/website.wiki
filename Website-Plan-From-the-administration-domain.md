@@ -22,7 +22,7 @@
 * **Users** [Users should not be generalised here, they are either Donors / Cases]
  * Fill his basic data (Name, Date Of Birth, Gender, Location, Blood Type)
  * See Donors List [To be discussed, might be able to view statistics only]
- *~~See Any Donor Profile~~ [NO]
+ * ~~See Any Donor Profile~~ [NO]
 
 ***
 * **Technical Info**
